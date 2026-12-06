@@ -9,10 +9,9 @@ Windows 10 and 11. The source code comes with every download.
 
 <h2 align="center">Download and Start</h2>
 
-1. Download the `Cloud_Village` zip from the [latest release](../../releases/latest) and unzip it anywhere.
-2. Install Python 3.14 or newer from [python.org](https://www.python.org/downloads/) if you don't have it.
-3. Double-click `Cloud Village.exe`.
-4. A setup guide opens and walks you through the rest!
+1. Download the `Cloud-Village` zip from the [latest release](../../releases/latest) and unzip it anywhere.
+2. Double-click `Cloud Village.exe`.
+3. A setup guide opens and walks you through the rest!
 
 <h2 align="center">What It Does</h2>
 
